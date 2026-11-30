@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "freckle": {
+      "url": "https://next-api.freckle.io/mcp/full"
+    }
+  }
+}

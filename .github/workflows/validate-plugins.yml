@@ -21,6 +21,8 @@ jobs:
           node-version: '22'
       - name: Audit submitted files and skill copies
         run: python3 scripts/audit_claude_directory.py
+      - name: Check Cursor and Grok manifests
+        run: python3 scripts/validate_cursor_grok.py
       - name: Install Claude validator
         run: npm install --global @anthropic-ai/claude-code@2.1.318
       - name: Validate Claude plugin and marketplace
