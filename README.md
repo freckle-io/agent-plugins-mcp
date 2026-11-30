@@ -58,6 +58,22 @@ MCP server only, without the skills:
 codex mcp add freckle --url https://next-api.freckle.io/mcp/full
 ```
 
+## Cursor
+
+Install **Freckle** from the Cursor Marketplace once it is listed. Until then,
+copy [`freckle-mcp/`](./freckle-mcp/) to `~/.cursor/plugins/local/freckle`
+and reload Cursor; it connects the MCP server and adds the skills.
+
+## Grok
+
+- **Grok Bot:** ask it to "Add a custom MCP server called freckle at
+  https://next-api.freckle.io/mcp/full" and sign in.
+- **Grok app:** grok.com/connectors → New Connector → Custom, paste the URL.
+- **Grok Build:** install **freckle** from the xAI plugin marketplace once it
+  is listed.
+
+Submission steps for both are in [docs/cursor-grok-submission.md](./docs/cursor-grok-submission.md).
+
 ## Claude Desktop and claude.ai
 
 1. **Connect the server.** Settings → Connectors → *Add custom connector*.
@@ -123,6 +139,11 @@ For Codex, unzip into `~/.codex/skills` instead. Checksums are in
 - **`claude/freckle-mcp/`**: the complete Claude-only submission package,
   including its own manifest, icon, README, license and skill copies.
 - **`freckle-mcp/.codex-plugin/`**: Codex/ChatGPT manifest and MCP config.
+- **`freckle-mcp/.cursor-plugin/`** and **`.cursor-plugin/marketplace.json`**:
+  Cursor manifest, MCP config and repo index.
+- **`freckle-mcp/.grok-plugin/`** and **`freckle-mcp/.mcp.json`**: Grok Build
+  manifest and MCP config. `python3 scripts/validate_cursor_grok.py` checks
+  the Cursor and Grok files; CI runs it.
 
 When changing skills, update both `freckle-mcp/skills/` and
 `claude/freckle-mcp/skills/` with identical files. Run

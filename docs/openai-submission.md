@@ -20,10 +20,10 @@ No hooks, `.app.json`, `apps`, server headers, secrets, `test_credentials` or `r
 Build the ZIP the portal takes (the plugin in one top-level folder, no sibling files):
 
 ```bash
-Z=$(mktemp -d) && zip -q -r -X "$Z/freckle-mcp.zip" freckle-mcp -x '*.DS_Store' && unzip -l "$Z/freckle-mcp.zip"
+Z=$(mktemp -d) && zip -q -r -X "$Z/freckle-mcp.zip" freckle-mcp -x '*.DS_Store' 'freckle-mcp/.cursor-plugin/*' 'freckle-mcp/.grok-plugin/*' 'freckle-mcp/.mcp.json' 'freckle-mcp/README.md' && unzip -l "$Z/freckle-mcp.zip"
 ```
 
-Don't commit the ZIP. Bump `version` in the Codex manifest for every new OpenAI upload; the portal warns when a version is reused. The separate Claude package in `claude/freckle-mcp/` has its own release version and is not included in this ZIP.
+The `-x` list leaves out the Cursor and Grok files, which share this folder ([Cursor and Grok submission](./cursor-grok-submission.md)). Don't commit the ZIP. Bump `version` in the Codex manifest for every new OpenAI upload; the portal warns when a version is reused. The separate Claude package in `claude/freckle-mcp/` has its own release version and is not included in this ZIP.
 
 ### MCP configuration
 
