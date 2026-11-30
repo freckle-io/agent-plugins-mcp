@@ -22,7 +22,7 @@ PACKAGE_CONFIGS = {
 }
 MANIFEST_FIELDS = {
     "name", "version", "description", "author", "homepage", "repository",
-    "license", "keywords", "mcpServers", "skills", "privacyPolicyUrl",
+    "license", "keywords", "mcpServers", "skills", "privacyPolicyUrl", "icon",
 }
 SERVER_FIELDS = {
     "type", "url", "headers", "timeout", "alwaysLoad", "oauth", "name",

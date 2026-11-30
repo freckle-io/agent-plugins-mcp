@@ -19,6 +19,28 @@ runs can spend your Workspace's Freckle credits; the skills require a cost quote
 and your approval before spending them. Buying credits and deleting accounts
 are not exposed by the plugin.
 
+## Data sources, legal basis and opt-out
+
+Freckle returns business contact details for named people, such as work emails,
+phone numbers, job titles and employers. It can also find personal emails and
+phone numbers when a user adds those steps to a Workflow and runs it on their
+own records.
+
+- **Where the data comes from:** Freckle gets publicly available business
+  information, contact data and company intelligence from more than 40
+  third-party data providers, including AI Ark, Apollo, ContactOut, Dropcontact,
+  Findymail, Forager, FullEnrich, Hunter, LeadMagic, Limadata and ZeroBounce.
+  It also uses records that customers import from their own CRM or CSV files.
+- **Legal basis:** Freckle processes this data on the basis of legitimate
+  interests in business-to-business prospecting. For records a customer
+  imports or enriches, the customer is the controller and Freckle processes the
+  data on their behalf.
+- **Opt-out:** if you appear in Freckle's results and want to be removed, email
+  [privacy@freckle.io](mailto:privacy@freckle.io). For data a Freckle customer
+  holds about you, you can also contact that company directly.
+
+See the [privacy policy](https://freckle.io/privacy-policy) for details.
+
 ## Directory submission
 
 Submit repository `freckle-io/agent-plugins-mcp`, plugin folder
