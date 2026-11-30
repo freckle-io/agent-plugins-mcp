@@ -30,7 +30,6 @@ Freckle runs GTM data work: find companies and people, fill emails, phones and c
 - Running a workflow on a schedule, keeping it fresh, "on a cron", "make it automatic", pausing one, or "when the first finishes run the second": the app's Scheduled Workflows, in [BUILD.md](BUILD.md). In your reply, call it a Scheduled Workflow ("I set up a Scheduled Workflow that…").
 - Ad audiences: [ADS.md](ADS.md). Signals: [SIGNALS.md](SIGNALS.md).
 - A node needs an integration the org lacks: name it and send the `connections_setup` form.
-- The user asks to snapshot, share or send this session or transcript to Freckle (feedback, a bug, "run the snapshot"): `snapshot_createUpload`, following its description. It needs a local shell; in a hosted chat, say it is unavailable there.
 
 ## Facts the tools do not show yet
 - A run that waits in the queue for 24 hours while the Workspace has no credits is cancelled; a top-up does not revive it, so rerun those rows after topping up.
