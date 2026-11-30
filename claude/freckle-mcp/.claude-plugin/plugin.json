@@ -21,5 +21,6 @@
   ],
   "mcpServers": "./.mcp.json",
   "skills": "./skills/",
-  "privacyPolicyUrl": "https://freckle.io/privacy-policy"
+  "privacyPolicyUrl": "https://freckle.io/privacy-policy",
+  "icon": "./.claude-plugin/icon.png"
 }
