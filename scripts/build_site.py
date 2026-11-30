@@ -42,14 +42,13 @@ GROUPS = [
     ("lists", "List building", ("listBuilds",)),
     ("workflows", "Workflows and enrichment", ("workflowDrafts", "workflowNodes", "workflows")),
     ("runs", "Workflow runs", ("workflowRuns",)),
-    (
-        "imports",
-        "CRM and warehouse imports",
-        ("hubspotDatasetSources", "salesforceDatasetSources", "attioDatasetSources", "snowflakeDatasetSources"),
-    ),
+    ("imports", "CRM imports", ("hubspotDatasetSources", "salesforceDatasetSources", "attioDatasetSources")),
     ("signals", "Signals", ("signals",)),
     ("ads", "Ads audiences", ("adAudienceSyncs",)),
 ]
+
+# Tool prefixes behind an org feature flag (knowledgeHub, snowflakeConnections), left out until they ship to everyone.
+HIDDEN = ("knowledge_hub", "snowflakeDatasetSources")
 
 COST_LABEL = {
     "": "Read only",
@@ -67,7 +66,7 @@ ENTRY = re.compile(r"(\w+):\s*(read|write)\(\s*'([^']+)'(?:,\s*(?:hints\([^)]*\)
 
 def parse_annotations(source: str) -> list[dict]:
     body = re.sub(r"//[^\n]*", "", source[source.index("FULL_MCP_TOOL_EFFECTS") :])
-    tools = [{"name": n, "title": t, "cost": c} for n, _k, t, c in ENTRY.findall(body)]
+    tools = [{"name": n, "title": t, "cost": c} for n, _k, t, c in ENTRY.findall(body) if not n.startswith(HIDDEN)]
     if len(tools) < 50:
         sys.exit(f"parsed only {len(tools)} tools; has Annotations.ts changed shape?")
     return tools

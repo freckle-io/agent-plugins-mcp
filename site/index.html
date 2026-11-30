@@ -107,19 +107,18 @@ footer { border-top:1px solid var(--line); padding:20px 24px; text-align:center;
 <h2 id="what-you-can-ask">What you can ask<a class="anchor" href="#what-you-can-ask">#</a></h2>
 <ul><li>"Which Workspace am I in and how many credits do I have?"</li><li>"Preview VPs of Sales at US software companies with 50 to 500 employees. Don't build anything yet."</li><li>"Make a Workbook from these 20 domains and fill in industry, headcount and HQ country."</li><li>"Find work emails for everyone in my <em>Webinar attendees</em> Dataset. Run 10 rows first and show me."</li><li>"Import my HubSpot contacts in the <em>Customers</em> list every morning and enrich new ones."</li><li>"Watch these accounts for hiring and funding Signals."</li><li>"Sync the <em>High intent</em> Dataset to a LinkedIn matched audience."</li></ul>
 <h2 id="credits-and-safety">Credits and safety<a class="anchor" href="#credits-and-safety">#</a></h2>
-<ul><li><strong>Approval before spend.</strong> The server tells your agent to quote the maximum cost and get your yes before anything spends credits, to run a sample first when a job is over 100 rows, and to get your approval on a plan before it creates, imports, connects or builds anything.</li><li><strong>Labelled tools.</strong> Every tool carries MCP annotations (read-only, destructive, idempotent, open-world) so your client can auto-approve reads and ask before writes. The reference below shows which tools can spend credits.</li><li><strong>Secrets stay out of chat.</strong> API keys for integrations are entered in a Freckle browser form that <code>connections_setup</code> links to, never in tool arguments.</li><li><strong>One Workspace per session.</strong> The session uses the Workspace you picked at sign-in. Ask your agent to switch, and it changes only that session.</li></ul>
+<ul><li><strong>Approval before spend.</strong> The server tells your agent to quote the maximum cost and get your yes before anything spends credits, to run a sample first when a job is over 100 rows, and to get your approval on a plan before it creates, imports, connects or builds anything.</li><li><strong>Labelled tools.</strong> Every tool carries MCP annotations (read-only, destructive, idempotent, open-world) so your client can auto-approve reads and ask before writes. The reference below shows which tools can spend credits.</li><li><strong>Secrets stay out of chat.</strong> API keys for integrations are entered in a Freckle browser form that <code>connections_setup</code> links to, never in tool arguments.</li><li><strong>Workspace on every call.</strong> Tools act in the Workspace you picked at sign-in. To work in another one you belong to, your agent names it on each tool call, so nothing changes for your other sessions.</li></ul>
 <h2 id="data-and-privacy">Data and privacy<a class="anchor" href="#data-and-privacy">#</a></h2>
 <p>Freckle sees only what your agent sends to the tools and returns only data from your Workspace and the providers your Workflows call. Customer data is never used to train AI models. Freckle is SOC 2 Type II audited. <code>snapshot_createUpload</code> shares the current session transcript with the Freckle team for debugging or feedback. Its description tells agents to call it only when you ask, and it works only in clients with a local shell (Claude Code, Codex).</p>
 <p>See the <a href="https://freckle.io/privacy-policy">privacy policy</a> and <a href="https://freckle.io/terms-of-service">terms of service</a>. Data requests: <a href="mailto:privacy@freckle.io">privacy@freckle.io</a>. Security: <a href="mailto:security@freckle.io">security@freckle.io</a>.</p>
 <h2 id="tools">Tools<a class="anchor" href="#tools">#</a></h2>
-<p class="muted">143 tools, generated from the server's tool annotations.</p>
-<details id="tools-workspace"><summary>Workspace and connections <span class="count">7</span></summary>
+<p class="muted">140 tools, generated from the server's tool annotations.</p>
+<details id="tools-workspace"><summary>Workspace and connections <span class="count">6</span></summary>
 <table><thead><tr><th>Tool</th><th>What it does</th><th>Effect</th></tr></thead><tbody>
 <tr><td><code>integrationCredentials_list</code></td><td>List Connections</td><td><span class="badge read">Read only</span></td></tr>
 <tr><td><code>integrationCredentials_delete</code></td><td>Delete Connection</td><td><span class="badge write">Free write</span></td></tr>
 <tr><td><code>connections_setup</code></td><td>Set Up Connection</td><td><span class="badge read">Read only</span></td></tr>
 <tr><td><code>workspace_context</code></td><td>Get Workspace Context</td><td><span class="badge read">Read only</span></td></tr>
-<tr><td><code>workspace_select</code></td><td>Switch Workspace</td><td><span class="badge write">Free write</span></td></tr>
 <tr><td><code>workspace_updateWorkspaceTimeZone</code></td><td>Set Workspace Time Zone</td><td><span class="badge write">Free write</span></td></tr>
 <tr><td><code>snapshot_createUpload</code></td><td>Share Session Transcript With Freckle</td><td><span class="badge write">Free write</span></td></tr>
 </tbody></table></details>
@@ -234,7 +233,7 @@ footer { border-top:1px solid var(--line); padding:20px 24px; text-align:center;
 <tr><td><code>workflowRuns_cancelAllWorkbookRuns</code></td><td>Cancel All Workbook Runs</td><td><span class="badge write">Free write</span></td></tr>
 <tr><td><code>workflowRuns_wait</code></td><td>Wait for Runs</td><td><span class="badge read">Read only</span></td></tr>
 </tbody></table></details>
-<details id="tools-imports"><summary>CRM and warehouse imports <span class="count">26</span></summary>
+<details id="tools-imports"><summary>CRM imports <span class="count">24</span></summary>
 <table><thead><tr><th>Tool</th><th>What it does</th><th>Effect</th></tr></thead><tbody>
 <tr><td><code>hubspotDatasetSources_create</code></td><td>Import from HubSpot</td><td><span class="badge write">Starts work, free</span></td></tr>
 <tr><td><code>hubspotDatasetSources_setSchedule</code></td><td>Set HubSpot Import Schedule</td><td><span class="badge write">Enables later spend</span></td></tr>
@@ -260,8 +259,6 @@ footer { border-top:1px solid var(--line); padding:20px 24px; text-align:center;
 <tr><td><code>attioDatasetSources_deleteSchedule</code></td><td>Delete Attio Import Schedule</td><td><span class="badge write">Free write</span></td></tr>
 <tr><td><code>attioDatasetSources_objects</code></td><td>List Attio Objects</td><td><span class="badge read">Read only</span></td></tr>
 <tr><td><code>attioDatasetSources_attributes</code></td><td>List Attio Attributes</td><td><span class="badge read">Read only</span></td></tr>
-<tr><td><code>snowflakeDatasetSources_previewQuery</code></td><td>Preview Snowflake Query</td><td><span class="badge read">Read only</span></td></tr>
-<tr><td><code>snowflakeDatasetSources_createImport</code></td><td>Import from Snowflake</td><td><span class="badge spend">May spend credits</span></td></tr>
 </tbody></table></details>
 <details id="tools-signals"><summary>Signals <span class="count">11</span></summary>
 <table><thead><tr><th>Tool</th><th>What it does</th><th>Effect</th></tr></thead><tbody>
@@ -288,7 +285,7 @@ footer { border-top:1px solid var(--line); padding:20px 24px; text-align:center;
 </tbody></table></details>
 <h2 id="troubleshooting">Troubleshooting<a class="anchor" href="#troubleshooting">#</a></h2>
 <p><strong>Sign-in loops or the server shows as disconnected.</strong> Remove the connection and add it again, or run <code>/mcp</code> in Claude Code and pick <strong>Re-authenticate</strong>.</p>
-<p><strong>My agent is in the wrong Workspace.</strong> Ask it to "switch Freckle Workspace"; it lists the Workspaces you belong to and switches this session.</p>
+<p><strong>My agent is in the wrong Workspace.</strong> Ask it to "use my other Freckle Workspace"; it lists the Workspaces you belong to and names the one you pick on its tool calls.</p>
 <p><strong>Tools are missing.</strong> Check that the URL ends in <code>/mcp/full</code>. Some clients cap the number of tools; turn off tool groups you don't need.</p>
 <p><strong>A run spent more than I expected.</strong> Ask your agent for "my Freckle credit usage today" to see it itemised in chat, or check usage in the Freckle app.</p>
 <h2 id="support">Support<a class="anchor" href="#support">#</a></h2>

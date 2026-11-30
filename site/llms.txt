@@ -1,6 +1,6 @@
 # Freckle MCP server
 
-> Freckle's hosted MCP server lets AI agents build company and people lists, enrich leads, author and run Workflows, import HubSpot, Salesforce, Attio and Snowflake records, monitor Signals and sync Ads audiences in a Freckle Workspace. URL: https://next-api.freckle.io/mcp/full (Streamable HTTP, OAuth).
+> Freckle's hosted MCP server lets AI agents build company and people lists, enrich leads, author and run Workflows, import HubSpot, Salesforce and Attio records, monitor Signals and sync Ads audiences in a Freckle Workspace. URL: https://next-api.freckle.io/mcp/full (Streamable HTTP, OAuth).
 
 ## Docs
 

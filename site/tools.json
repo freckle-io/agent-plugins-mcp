@@ -555,16 +555,6 @@
     "cost": ""
   },
   {
-    "name": "snowflakeDatasetSources_previewQuery",
-    "title": "Preview Snowflake Query",
-    "cost": ""
-  },
-  {
-    "name": "snowflakeDatasetSources_createImport",
-    "title": "Import from Snowflake",
-    "cost": "spend"
-  },
-  {
     "name": "signals_listSignalTypes",
     "title": "List Signal Types",
     "cost": ""
@@ -698,11 +688,6 @@
     "name": "workspace_context",
     "title": "Get Workspace Context",
     "cost": ""
-  },
-  {
-    "name": "workspace_select",
-    "title": "Switch Workspace",
-    "cost": "free"
   },
   {
     "name": "workspace_updateWorkspaceTimeZone",

@@ -102,8 +102,9 @@ local servers, bridge it with `npx -y mcp-remote https://next-api.freckle.io/mcp
   and ask before writes. The reference below shows which tools can spend credits.
 - **Secrets stay out of chat.** API keys for integrations are entered in a
   Freckle browser form that `connections_setup` links to, never in tool arguments.
-- **One Workspace per session.** The session uses the Workspace you picked at
-  sign-in. Ask your agent to switch, and it changes only that session.
+- **Workspace on every call.** Tools act in the Workspace you picked at
+  sign-in. To work in another one you belong to, your agent names it on each
+  tool call, so nothing changes for your other sessions.
 
 ## Data and privacy
 
@@ -121,7 +122,7 @@ privacy@freckle.io. Security: security@freckle.io.
 ## Tools
 
 <!-- tools:start -->
-143 tools, generated from the server's tool annotations.
+140 tools, generated from the server's tool annotations.
 
 ### Workspace and connections
 
@@ -131,7 +132,6 @@ privacy@freckle.io. Security: security@freckle.io.
 | `integrationCredentials_delete` | Delete Connection | Free write |
 | `connections_setup` | Set Up Connection | Read only |
 | `workspace_context` | Get Workspace Context | Read only |
-| `workspace_select` | Switch Workspace | Free write |
 | `workspace_updateWorkspaceTimeZone` | Set Workspace Time Zone | Free write |
 | `snapshot_createUpload` | Share Session Transcript With Freckle | Free write |
 
@@ -258,7 +258,7 @@ privacy@freckle.io. Security: security@freckle.io.
 | `workflowRuns_cancelAllWorkbookRuns` | Cancel All Workbook Runs | Free write |
 | `workflowRuns_wait` | Wait for Runs | Read only |
 
-### CRM and warehouse imports
+### CRM imports
 
 | Tool | What it does | Effect |
 | --- | --- | --- |
@@ -286,8 +286,6 @@ privacy@freckle.io. Security: security@freckle.io.
 | `attioDatasetSources_deleteSchedule` | Delete Attio Import Schedule | Free write |
 | `attioDatasetSources_objects` | List Attio Objects | Read only |
 | `attioDatasetSources_attributes` | List Attio Attributes | Read only |
-| `snowflakeDatasetSources_previewQuery` | Preview Snowflake Query | Read only |
-| `snowflakeDatasetSources_createImport` | Import from Snowflake | May spend credits |
 
 ### Signals
 
@@ -322,8 +320,9 @@ privacy@freckle.io. Security: security@freckle.io.
 **Sign-in loops or the server shows as disconnected.** Remove the connection
 and add it again, or run `/mcp` in Claude Code and pick **Re-authenticate**.
 
-**My agent is in the wrong Workspace.** Ask it to "switch Freckle Workspace";
-it lists the Workspaces you belong to and switches this session.
+**My agent is in the wrong Workspace.** Ask it to "use my other Freckle
+Workspace"; it lists the Workspaces you belong to and names the one you pick
+on its tool calls.
 
 **Tools are missing.** Check that the URL ends in `/mcp/full`. Some clients cap
 the number of tools; turn off tool groups you don't need.
