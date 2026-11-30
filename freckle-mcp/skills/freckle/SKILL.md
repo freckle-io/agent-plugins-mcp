@@ -1,6 +1,6 @@
 ---
 name: freckle
-description: "Freckle is reached through the Freckle MCP tools; read this skill before any Freckle request. Use it to find companies or people, get work emails, phone numbers or company details, enrich or score leads or a CSV of accounts, import HubSpot or Salesforce records, push Datasets to LinkedIn, Meta or Google Ads audiences, manage Workbooks and Workflows with their Datasets and runs, monitor Signals for new hires, job openings or job changes, or check the signed-in account, credits and connections. Use it for these requests even when the user does not name Freckle."
+description: "Work in Freckle through its MCP tools: find companies or people, get work emails, phone numbers or company details, enrich or score leads or a CSV of accounts, import HubSpot or Salesforce records, push Datasets to LinkedIn, Meta or Google Ads audiences, manage Workbooks and Workflows with their Datasets and runs, monitor Signals for new hires, job openings or job changes, or check the signed-in account, credits and connections. Read this skill before any Freckle request, and use it for these requests even when the user does not name Freckle."
 ---
 
 # Freckle through MCP
