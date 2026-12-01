@@ -1,7 +1,7 @@
 {
   "name": "freckle",
   "description": "Build company and people lists, enrich leads, author and run Workflows, import HubSpot and Salesforce records, monitor Signals and sync Ads audiences in Freckle, through Freckle's hosted MCP server.",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "author": {
     "name": "Freckle",
     "email": "support@freckle.io",
@@ -22,5 +22,5 @@
   "mcpServers": "./.mcp.json",
   "skills": "./skills/",
   "privacyPolicyUrl": "https://freckle.io/privacy-policy",
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "https://raw.githubusercontent.com/freckle-io/agent-plugins-mcp/main/claude/freckle-mcp/.claude-plugin/icon.png"
 }
