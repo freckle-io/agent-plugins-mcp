@@ -1,7 +1,7 @@
 {
   "name": "freckle",
-  "version": "1.0.0",
-  "description": "Build company and people lists, enrich leads, author and run Workflows, import HubSpot and Salesforce records, monitor Signals and sync Ads audiences in Freckle, through Freckle's hosted MCP server.",
+  "version": "1.0.1",
+  "description": "Prospect, enrich, and automate your GTM data without leaving Grok. Search for companies and people, enrich them with work emails, phone numbers, and company details, build and schedule workflows, monitor signals like job changes, or sync audiences to your ad platforms, all from your conversation. Ask things like “Find RevOps leaders at Series B fintechs and get their work emails,” and Freckle runs it in your workspace, checking with you before any list build or enrichment.",
   "author": {
     "name": "Freckle",
     "email": "support@freckle.io",
