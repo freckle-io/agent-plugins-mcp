@@ -22,9 +22,7 @@ are not exposed by the plugin.
 ## Data sources, legal basis and opt-out
 
 Freckle returns business contact details for named people, such as work emails,
-phone numbers, job titles and employers. It can also find personal emails and
-phone numbers when a user adds those steps to a Workflow and runs it on their
-own records.
+phone numbers, job titles and employers.
 
 - **Where the data comes from:** Freckle gets publicly available business
   information, contact data and company intelligence from more than 40
