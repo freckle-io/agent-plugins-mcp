@@ -1,6 +1,6 @@
 ---
 name: freckle
-description: "Work in Freckle through its MCP tools: find companies or people, get work emails, phone numbers or company details, enrich or score leads or a CSV of accounts, import HubSpot or Salesforce records, push Datasets to LinkedIn, Meta or Google Ads audiences, manage Workbooks and Workflows with their Datasets and runs, monitor Signals for new hires, job openings or job changes, or check the signed-in account, credits and connections. Read this skill before any Freckle request, and use it for these requests even when the user does not name Freckle."
+description: 'Work in Freckle through its MCP tools: find companies or people, get work emails, phone numbers or company details, enrich or score leads or a CSV of accounts, import HubSpot or Salesforce records, push Datasets to LinkedIn, Meta or Google Ads audiences, manage Workbooks and Workflows with their Datasets and runs, monitor Signals for new hires, job openings or job changes, or check the signed-in account, credits and connections. Read this skill before any Freckle request.'
 ---
 
 # Freckle through MCP
@@ -8,8 +8,9 @@ description: "Work in Freckle through its MCP tools: find companies or people, g
 Freckle runs GTM data work: find companies and people, fill emails, phones and company facts through provider waterfalls, score and route rows, import CRM records, push ad audiences and watch Signals. Tool schemas and descriptions are authoritative for how to call things; this skill adds the GTM judgment they do not.
 
 ## Ground rules
+
 - **Turn economy.** Every round trip costs the user seconds. These core Freckle tools are already loaded, so call them directly, never through `ToolSearch`: `workspace_context`, `creditUsage_getCurrentCredits`, `workflows_listWorkflows`, `workflows_getWorkflow`, `workflows_getWorkflowRevision`, `workflowNodes_listWorkflowNodes`, `workflowNodes_getWorkflowNodes`, `workbooks_createWorkbook`, `datasets_createWorkbookDataset`, `datasets_createCsvUploadUrl`, `datasets_importDatasetCsv`, `datasets_getDataset`, `datasets_createWorkflowDatasetConnection`, `workflows_buildWorkflow`, `workflowRuns_wait`, `datasets_waitForCsvImport`, `datasets_listDatasetEntries`, `datasets_getWorkflowDatasetConnection`, `datasets_listWorkflowDatasetConnectionRuns`, `datasets_runWorkflowDatasetConnectionEntries`, `datasets_triggerWorkflowDatasetConnection`. Their full names add the server prefix (`mcp__freckle__workspace_context`; use your server's name if it is not `freckle`). Only Freckle tools take that prefix: your own tools (`Skill`, `Bash`, `Read`, `ToolSearch`) keep their plain names. Every other Freckle tool is not loaded: its arguments are unknown until you load it, so before its first call load it (with any others you need) in one `ToolSearch` `select:` call with their full names. In your first turn call `workspace_context` together with your skill reads, then make independent tool calls in parallel in one message. Keep messages short: a plan is a few plain sentences, one diagram and one fields table with its cost; questions are numbered one-liners with a recommended answer; narrate at most one line per phase.
-- Call `workspace_context` first; all work happens in that Workspace. For another Workspace, pick it from `workspace_context` and call `workspace_select`; no new sign-in is needed.
+- Call `workspace_context` first to pick the Workspace. Tools act in `defaultWorkspace`, the one chosen at sign-in. To work in another, pass its slug as `workspace` on every call to a tool that takes it, for the rest of the conversation; no new sign-in is needed.
 - Find named targets by id or name, archived ones too, and ask when a name is ambiguous. A missing target is not permission to create a replacement.
 - When a Workflow the user made or edited and a Freckle-managed (Library) one do the same job, use the user's; say which and why. Freckle-managed Workflows have `managed: true`.
 - Do what was asked and stop there: preview, import, build, run and ongoing automation are different scopes.
@@ -24,6 +25,7 @@ Freckle runs GTM data work: find companies and people, fill emails, phones and c
 - Talk to a GTM user: product words are fine; translate programming terms.
 
 ## Routes
+
 - Anything to build (a call, notes, an idea, "build a workbook that…"): read [freckle-plan](../freckle-plan/SKILL.md) before your first reply, plan with it and get its approval before BUILD.md's first write.
 - Company or people lists and CRM imports: [LIST.md](LIST.md). People at companies already in a Dataset are a workflow step (Apollo people), not a list search.
 - Build, run or change workflows: [BUILD.md](BUILD.md). Change a saved workflow in place rather than rebuilding it.
@@ -32,6 +34,7 @@ Freckle runs GTM data work: find companies and people, fill emails, phones and c
 - A node needs an integration the org lacks: name it and send the `connections_setup` form.
 
 ## Facts the tools do not show yet
+
 - A run that waits in the queue for 24 hours while the Workspace has no credits is cancelled; a top-up does not revive it, so rerun those rows after topping up.
 - Archived Workbooks and Datasets refuse imports and triggers; archiving a Workbook removes its Signals.
 - Connections cannot be deleted and their mapping is fixed; a mapping change needs a new connection.

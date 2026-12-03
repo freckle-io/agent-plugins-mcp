@@ -1,6 +1,6 @@
 ---
 name: freckle-plan
-description: "Plan a Freckle build: turn a sales call, transcript, meeting notes, a Slack thread or a loose idea into a build spec and plan before anything is built. Use it for \"build this\" or \"set this up\" asks, even when Freckle is not named."
+description: "Plan a Freckle build: turn a sales call, transcript, meeting notes, a Slack thread or a loose idea into a build spec and plan before anything is built. Use it for \"build this\" or \"set this up\" asks in Freckle."
 ---
 
 # Plan a Freckle build
@@ -17,7 +17,7 @@ Turn the ask into a short plan before building anything. Write it even without t
 
 ## Design for coverage
 - Aim for the most rows ending with a correct value, and never drop or filter rows to finish faster. Misses stay honest misses.
-- Recover missing identifiers first (a live domain, a LinkedIn URL) with their own waterfall, rejoin, then run later steps once for every row.
+- Recover missing identifiers first (a live domain, a LinkedIn URL, a work email when a row has none) with their own waterfall, rejoin, then run later steps once for every row.
 - For the top N people, search each seniority level separately and fill slots from the top down, each slot with its own columns.
 - Reuse what exists: values the Dataset already has, saved workflows and waterfalls (connect them to the Dataset that holds their fields), and the user's Workbook. Treat given rows as real.
 - Match every saved Workflow `workflows_listWorkflows` returns against each stage of the objective, not just the first. When saved Workflows cover consecutive stages (email to LinkedIn URL, then LinkedIn URL to a profile with employer and role), the plan embeds them in order as steps of one new Workflow: name each, and build new steps only for what they leave out.
@@ -26,7 +26,7 @@ Turn the ask into a short plan before building anything. Write it even without t
 - Ordered providers, each running only when the one before missed. Keep the user's order; otherwise the most accurate for the objective, cheapest among equals.
 - A value a provider already returned (Apollo's email) is the first rung. Validate every found email and phone inside the waterfall, so a bad value falls through to the next provider.
 - Gate each rung on this objective's previous miss: wire a provider's `not_found` and `onFailure` straight to the next rung; gate a provider without cases (Apollo returning `[]`) with a `code` node's `config.cases`. Every paid step sits inside its gate.
-- End every waterfall except contact info with its own Research Agent; a contact-info waterfall ends at its last structured provider and emits the miss.
+- A waterfall for a fact the web can confirm (domain, URL, firmographics) may end with its own Research Agent; a contact-info waterfall ends at its last structured provider and emits the miss.
 - Rejoin branches at the first shared value with one collector `code` node, and decide what it emits when every provider misses.
 - A gate on another workflow's result matches the exact values that workflow emits (`Tier 1`, not `1`) and its success status; anything else takes the skip path.
 
