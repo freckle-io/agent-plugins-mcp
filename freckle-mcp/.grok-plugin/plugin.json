@@ -1,6 +1,6 @@
 {
   "name": "freckle",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Prospect, enrich, and automate your GTM data without leaving Grok. Search for companies and people, enrich them with work emails, phone numbers, and company details, build and schedule workflows, monitor signals like job changes, or sync audiences to your ad platforms, all from your conversation. Ask things like “Find RevOps leaders at Series B fintechs and get their work emails,” and Freckle runs it in your workspace, checking with you before any list build or enrichment.",
   "author": {
     "name": "Freckle",
