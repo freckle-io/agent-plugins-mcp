@@ -1,0 +1,87 @@
+name: Publish hosted marketplace
+
+# Publishes a git-free copy of this marketplace to Cloudflare R2, under the
+# `mcp/` prefix of the bucket freckle-io/agent-plugins publishes to, so users
+# can run
+#   claude plugin marketplace add <R2_PLUGINS_PUBLIC_BASE_URL>/mcp/marketplace.json
+# without git (and without the macOS command line tools prompt). Codex users
+# download <R2_PLUGINS_PUBLIC_BASE_URL>/mcp/codex/freckle-mcp-plugins.zip,
+# unzip it and add the folder as a local marketplace.
+#
+# The one-click "Open in Claude" / "Open in Codex" install prompts in
+# freckle-io/next point at these URLs. Everything this job writes is under
+# `mcp/`, so it never touches the CLI plugin's files at the bucket root.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: publish-hosted-marketplace
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      R2_BUCKET: ${{ vars.R2_PLUGINS_BUCKET }}
+      R2_PUBLIC_BASE_URL: ${{ vars.R2_PLUGINS_PUBLIC_BASE_URL }}
+      R2_PREFIX: mcp
+      R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_PLUGINS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_PLUGINS_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      # Newer AWS CLIs send checksum headers by default, which R2 can reject.
+      AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+      AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build archives and marketplace.json
+        run: |
+          python3 scripts/build-hosted-marketplace.py \
+            "$R2_PUBLIC_BASE_URL/$R2_PREFIX" dist-hosted "${GITHUB_SHA::12}"
+
+      - name: Upload plugin archives (immutable paths)
+        run: |
+          aws s3 cp dist-hosted/plugins "s3://$R2_BUCKET/$R2_PREFIX/plugins" --recursive \
+            --endpoint-url "$R2_ENDPOINT" \
+            --content-type application/zip \
+            --cache-control "public, max-age=31536000, immutable"
+
+      - name: Upload Codex marketplace zip (stable URL)
+        run: |
+          aws s3 cp dist-hosted/codex "s3://$R2_BUCKET/$R2_PREFIX/codex" --recursive \
+            --endpoint-url "$R2_ENDPOINT" \
+            --cache-control "public, max-age=60"
+
+      # Uploaded last so it never points at an archive that isn't there yet.
+      - name: Upload marketplace.json (stable URL)
+        run: |
+          aws s3 cp dist-hosted/marketplace.json "s3://$R2_BUCKET/$R2_PREFIX/marketplace.json" \
+            --endpoint-url "$R2_ENDPOINT" \
+            --content-type application/json \
+            --cache-control "public, max-age=60"
+
+      # curl, not Python: r2.dev answers Python's default user agent with 403.
+      - name: Verify public URLs and checksums
+        run: |
+          set -euo pipefail
+          base="$R2_PUBLIC_BASE_URL/$R2_PREFIX"
+          curl -fsS "$base/marketplace.json" -o served.json
+          jq -r '.plugins[].source | select(type == "object" and .source == "archive") | "\(.sha256) \(.url)"' served.json |
+            while read -r sha url; do
+              got=$(curl -fsS "$url" | sha256sum | cut -d' ' -f1)
+              [ "$got" = "$sha" ] || { echo "sha256 mismatch: $url"; exit 1; }
+              echo "ok $url"
+            done
+          for zip in dist-hosted/codex/*.zip; do
+            url="$base/codex/$(basename "$zip")"
+            got=$(curl -fsS "$url" | sha256sum | cut -d' ' -f1)
+            [ "$got" = "$(curl -fsS "$url.sha256" | tr -d '[:space:]')" ] || { echo "sha256 mismatch: $url"; exit 1; }
+            echo "ok $url"
+          done

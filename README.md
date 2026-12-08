@@ -34,6 +34,14 @@ Install the plugin. It connects the MCP server and adds the skills in one step:
 Then run `/mcp`, pick **freckle**, sign in to Freckle in the browser and choose
 your Workspace.
 
+No git on the machine? Add the hosted copy instead. Every push to `main`
+publishes it, so auto-update works the same way:
+
+```bash
+claude plugin marketplace add https://pub-4e5cef62a7ec41548f898cbba9bdcaf3.r2.dev/mcp/marketplace.json
+claude plugin install freckle@freckle-mcp-plugins
+```
+
 For the Claude plugin directory, submit repository `freckle-io/agent-plugins-mcp`
 and folder **`claude/freckle-mcp`**. See the [file inventory and validation
 report](./docs/claude-directory-audit.md).
@@ -51,6 +59,12 @@ codex plugin marketplace add freckle-io/agent-plugins-mcp
 ```
 
 Open Codex, run `/plugins`, install **Freckle** and sign in when Codex asks.
+
+No git on the machine? Download
+`https://pub-4e5cef62a7ec41548f898cbba9bdcaf3.r2.dev/mcp/codex/freckle-mcp-plugins.zip`
+(its checksum is at the same URL plus `.sha256`), unzip it, then run
+`codex plugin marketplace add <unzipped folder>` and
+`codex plugin add freckle-mcp@freckle-mcp-plugins`. Download it again to upgrade.
 
 MCP server only, without the skills:
 
