@@ -2,6 +2,7 @@
 
 ## Company and people lists
 - Apollo or AI Ark: preview, then create and `listBuilds_run`. When the user names no provider, explain the difference that matters and recommend one.
+- One project keeps one Workbook. For each search after the first — per region, account batch or persona — or into a Workbook the user names, pass `workbookId` so the List becomes its own Dataset there. Pass a List's `datasetId` to add `resultLimit` more with its saved filters; different filters take `workbookId` instead.
 - Keep the import cap, preview size, qualified-result target and filter values separate. Pass the cap as `resultLimit` on every preview, with the filters the import will use.
 - A preview authorizes nothing. Show the candidates, the scope searched, the estimated cost and which criteria stay unverified; provider matches are not verified customers.
 - For new people, drop anyone already in the CRM or Dataset before counting; ask what "new" means when unclear. Pick the cheapest mode with the fields the deliverable needs.
