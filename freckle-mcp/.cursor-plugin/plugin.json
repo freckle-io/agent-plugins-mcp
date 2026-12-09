@@ -1,7 +1,7 @@
 {
   "name": "freckle",
-  "version": "1.0.3",
-  "description": "Build company and people lists, enrich leads, author and run Workflows, import HubSpot and Salesforce records, monitor Signals and sync Ads audiences in Freckle, through Freckle's hosted MCP server.",
+  "version": "1.0.4",
+  "description": "Freckle is a Clay alternative built for GTM teams who live in Cursor, Claude, or Codex. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations. All with simple pricing and no action credits, so you aren’t penalized as you grow. Freckle is free to start with 250 credits.",
   "author": {
     "name": "Freckle",
     "email": "support@freckle.io"
