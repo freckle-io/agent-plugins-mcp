@@ -1,7 +1,7 @@
 {
   "name": "freckle-mcp",
   "version": "1.0.9",
-  "description": "Freckle is a Clay alternative built for GTM teams who live in Claude Code or Codex. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations. All with simple pricing and no action credits, so you aren’t penalized as you grow. Freckle is free to start with 250 credits.",
+  "description": "Freckle is a Clay alternative built for GTM teams who live in Codex or Claude Code. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations. All with simple pricing and no action credits, so you aren’t penalized as you grow. Freckle is free to start with 250 credits.",
   "author": {
     "name": "Freckle",
     "email": "support@freckle.io",
@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "Freckle",
     "shortDescription": "GTM data enrichment",
-    "longDescription": "Freckle is a Clay alternative built for GTM teams who live in Claude Code or Codex. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations. All with simple pricing and no action credits, so you aren’t penalized as you grow. Freckle is free to start with 250 credits.",
+    "longDescription": "Freckle is a Clay alternative built for GTM teams who live in Codex or Claude Code. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations. All with simple pricing and no action credits, so you aren’t penalized as you grow. Freckle is free to start with 250 credits.",
     "developerName": "Freckle",
     "category": "Business & Operations",
     "capabilities": [
