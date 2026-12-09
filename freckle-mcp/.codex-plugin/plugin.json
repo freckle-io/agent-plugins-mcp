@@ -1,7 +1,7 @@
 {
   "name": "freckle-mcp",
-  "version": "1.0.5",
-  "description": "Freckle is a lead enrichment and GTM data platform for sales, marketing and RevOps teams. This plugin lets ChatGPT and Codex work in your Freckle Workspace through Freckle's hosted MCP server:\n\n- Find companies and people with AI Ark or Apollo searches, preview the matches, then build Lists.\n- Fill in work emails, phone numbers, and company details through provider waterfalls, then score or route rows.\n- Author, run, and schedule Workflows over Workbook Datasets, and report their results.\n- Import HubSpot and Salesforce records, pasted rows, or CSV files into Datasets.\n- Monitor Signals such as job openings, new hires, and job changes.\n- Sync Datasets to LinkedIn, Meta, and Google Ads audiences.\n- Check the Workspace, its usage, and its connections.\n\nYou need a Freckle account. You sign in with OAuth, and the plugin acts only in Workspaces you belong to. It asks for your approval before it runs a List build, an enrichment, or a Signal. You enter integration secrets only in Freckle's browser form, never in chat. Account and Workspace deletion are not available through the plugin.",
+  "version": "1.0.8",
+  "description": "Freckle helps sales, marketing and RevOps teams find prospects, enrich CRM data and automate go-to-market operations. Work in your Freckle Workspace from ChatGPT and Codex through Freckle's hosted MCP server:\n\n- Find companies and people with AI Ark or Apollo searches, preview the matches, then build Lists.\n- Fill in work emails, phone numbers, and company details through provider waterfalls, then score or route rows.\n- Author, run, and schedule Workflows over Workbook Datasets, and report their results.\n- Import HubSpot and Salesforce records, pasted rows, or CSV files into Datasets.\n- Monitor Signals such as job openings, new hires, and job changes.\n- Sync Datasets to LinkedIn, Meta, and Google Ads audiences.\n- Check the Workspace, its usage, and its connections.\n\nYou need a Freckle account. You sign in with OAuth, and the plugin acts only in Workspaces you belong to. It asks for your approval before it runs a List build, an enrichment, or a Signal. You enter integration secrets only in Freckle's browser form, never in chat. Account and Workspace deletion are not available through the plugin.",
   "author": {
     "name": "Freckle",
     "email": "support@freckle.io",
@@ -24,9 +24,9 @@
   "interface": {
     "displayName": "Freckle",
     "shortDescription": "Build and enrich lead lists",
-    "longDescription": "Freckle is a lead enrichment and GTM data platform for sales, marketing and RevOps teams. This plugin lets ChatGPT and Codex work in your Freckle Workspace through Freckle's hosted MCP server:\n\n- Find companies and people with AI Ark or Apollo searches, preview the matches, then build Lists.\n- Fill in work emails, phone numbers, and company details through provider waterfalls, then score or route rows.\n- Author, run, and schedule Workflows over Workbook Datasets, and report their results.\n- Import HubSpot and Salesforce records, pasted rows, or CSV files into Datasets.\n- Monitor Signals such as job openings, new hires, and job changes.\n- Sync Datasets to LinkedIn, Meta, and Google Ads audiences.\n- Check the Workspace, its usage, and its connections.\n\nYou need a Freckle account. You sign in with OAuth, and the plugin acts only in Workspaces you belong to. It asks for your approval before it runs a List build, an enrichment, or a Signal. You enter integration secrets only in Freckle's browser form, never in chat. Account and Workspace deletion are not available through the plugin.",
+    "longDescription": "Freckle helps sales, marketing and RevOps teams find prospects, enrich CRM data and automate go-to-market operations. Work in your Freckle Workspace from ChatGPT and Codex through Freckle's hosted MCP server:\n\n- Find companies and people with AI Ark or Apollo searches, preview the matches, then build Lists.\n- Fill in work emails, phone numbers, and company details through provider waterfalls, then score or route rows.\n- Author, run, and schedule Workflows over Workbook Datasets, and report their results.\n- Import HubSpot and Salesforce records, pasted rows, or CSV files into Datasets.\n- Monitor Signals such as job openings, new hires, and job changes.\n- Sync Datasets to LinkedIn, Meta, and Google Ads audiences.\n- Check the Workspace, its usage, and its connections.\n\nYou need a Freckle account. You sign in with OAuth, and the plugin acts only in Workspaces you belong to. It asks for your approval before it runs a List build, an enrichment, or a Signal. You enter integration secrets only in Freckle's browser form, never in chat. Account and Workspace deletion are not available through the plugin.",
     "developerName": "Freckle",
-    "category": "Productivity",
+    "category": "Business & Operations",
     "capabilities": [
       "Preview and build company and people lists from AI Ark and Apollo searches",
       "Find work emails, phone numbers and company details through provider waterfalls",
@@ -118,7 +118,8 @@
         "commerce_description": "Freckle doesn't sell products or process payments in ChatGPT or Codex. Some actions use the Workspace's existing Freckle credits; the plugin states the cost and asks before spending them. Credits and plans are managed outside the plugin, in the Freckle app."
       },
       "publication": {
-        "release_notes": "1.0.0: first directory release of Freckle. Build company and people lists, enrich leads, author and run Workflows, import HubSpot and Salesforce records, monitor Signals and sync Ads audiences through Freckle's hosted MCP server, with a cost quote and approval before credits are spent."
+        "release_notes": "1.0.8: use the separate freckle-mcp package identity for the MCP submission; retain explicit OAuth endpoints, CIMD authentication, the Business & Operations listing, and worldwide availability.",
+        "countries": []
       }
     }
   }

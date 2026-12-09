@@ -9,7 +9,9 @@
             "type": "oauth",
             "client": {
               "mode": "cimd"
-            }
+            },
+            "authorizationUrl": "https://clerk.freckle.io/oauth/authorize",
+            "tokenUrl": "https://clerk.freckle.io/oauth/token"
           }
         }
       }
