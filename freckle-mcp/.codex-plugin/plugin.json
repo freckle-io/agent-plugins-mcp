@@ -1,7 +1,7 @@
 {
   "name": "freckle-mcp",
-  "version": "1.0.9",
-  "description": "Freckle is a Clay alternative built for GTM teams who live in Codex or Claude. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations. All with simple pricing and no action credits, so you aren’t penalized as you grow. Freckle is free to start with 250 credits.",
+  "version": "1.0.10",
+  "description": "Freckle is data enrichment built for GTM teams who live in Codex. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep their CRMs data up to date.",
   "author": {
     "name": "Freckle",
     "email": "support@freckle.io",
@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "Freckle",
     "shortDescription": "GTM data enrichment",
-    "longDescription": "Freckle is a Clay alternative built for GTM teams who live in Codex or Claude. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations. All with simple pricing and no action credits, so you aren’t penalized as you grow. Freckle is free to start with 250 credits.",
+    "longDescription": "Freckle is data enrichment built for GTM teams who live in Codex. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep their CRMs data up to date.",
     "developerName": "Freckle",
     "category": "Business & Operations",
     "capabilities": [
@@ -118,7 +118,7 @@
         "commerce_description": "Freckle doesn't sell products or process payments in ChatGPT or Codex. Some actions use the Workspace's existing Freckle credits; the plugin states the cost and asks before spending them. Credits and plans are managed outside the plugin, in the Freckle app."
       },
       "publication": {
-        "release_notes": "1.0.9: update the Freckle product description and subtitle; retain the freckle-mcp package identity, explicit OAuth endpoints, CIMD authentication, the Business & Operations listing, and worldwide availability.",
+        "release_notes": "1.0.10: Updated the plugin description.",
         "countries": []
       }
     }
