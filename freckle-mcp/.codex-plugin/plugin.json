@@ -1,7 +1,7 @@
 {
   "name": "freckle-mcp",
   "version": "1.0.10",
-  "description": "Freckle is built for GTM teams. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations.",
+  "description": "Freckle is data enrichment built for GTM teams who live in Codex. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep their CRMs data up to date.",
   "author": {
     "name": "Freckle",
     "email": "support@freckle.io",
@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "Freckle",
     "shortDescription": "GTM data enrichment",
-    "longDescription": "Freckle is built for GTM teams. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations.",
+    "longDescription": "Freckle is data enrichment built for GTM teams who live in Codex. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep their CRMs data up to date.",
     "developerName": "Freckle",
     "category": "Business & Operations",
     "capabilities": [
