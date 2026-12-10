@@ -1,7 +1,7 @@
 {
   "name": "freckle-mcp",
   "version": "1.0.10",
-  "description": "Freckle helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations.",
+  "description": "Freckle is built for GTM teams. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations.",
   "author": {
     "name": "Freckle",
     "email": "support@freckle.io",
@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "Freckle",
     "shortDescription": "GTM data enrichment",
-    "longDescription": "Freckle helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations.",
+    "longDescription": "Freckle is built for GTM teams. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep CRM data up to date with native HubSpot, Salesforce, and Attio integrations.",
     "developerName": "Freckle",
     "category": "Business & Operations",
     "capabilities": [
@@ -118,7 +118,7 @@
         "commerce_description": "Freckle doesn't sell products or process payments in ChatGPT or Codex. Some actions use the Workspace's existing Freckle credits; the plugin states the cost and asks before spending them. Credits and plans are managed outside the plugin, in the Freckle app."
       },
       "publication": {
-        "release_notes": "1.0.10: revise the OpenAI description to focus on product capabilities and remove pricing, promotions, and comparisons with other platforms.",
+        "release_notes": "1.0.10: Updated the plugin description.",
         "countries": []
       }
     }
