@@ -208,3 +208,9 @@ workflow and Codex package. Update the matching files under
 sets and contents, so a missing copy, added file or edited skill cannot silently
 drift between clients. The submitted folder uses real files, without symlinks or
 paths outside its root.
+
+Both copies come from `plugins/freckle-mcp/skills` in freckle-io/next. Its
+`sync-mcp-plugin` workflow never pushes to `main`. It keeps one branch,
+`sync/next-skills`, rebuilt from `main` with the latest skills and one patch
+bump, and `open-skills-sync-pr` keeps a single PR open for it. Merge that PR
+when you want to ship a new version to the marketplaces.

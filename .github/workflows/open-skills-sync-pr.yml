@@ -1,0 +1,42 @@
+name: Open skills sync PR
+
+# freckle-io/next's sync-mcp-plugin workflow force-pushes sync/next-skills
+# whenever its MCP skills change: agent-plugins-mcp@main plus the new skills
+# and one patch bump. Its deploy key can push but can't open PRs, so this
+# opens one PR for the branch when none is open. Later pushes update that same
+# PR. Nothing ships until someone merges it.
+
+on:
+  push:
+    branches: [sync/next-skills]
+  workflow_dispatch:
+
+concurrency:
+  group: open-skills-sync-pr
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  open-pr:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      SYNC_BRANCH: sync/next-skills
+    steps:
+      - name: Open the PR if none is open
+        run: |
+          set -euo pipefail
+          open=$(gh pr list --head "$SYNC_BRANCH" --base main --state open --json number --jq '.[0].number // empty')
+          if [ -n "$open" ]; then
+            echo "PR #$open already tracks $SYNC_BRANCH; the push updated it."
+            exit 0
+          fi
+          gh pr create --head "$SYNC_BRANCH" --base main \
+            --title "Sync freckle-mcp skills from freckle-io/next" \
+            --body "Skill changes from \`plugins/freckle-mcp/skills\` in freckle-io/next, with one patch bump of the plugin manifests.
+
+          This PR stays open and updates itself on every skill change in next. Each sync rebuilds the branch from \`main\`, so it is always \`main\` plus the latest skills. Merge it when you want to ship, since every merge is a new version for the marketplaces to pick up. The next skill change after a merge opens a new PR."
