@@ -3,7 +3,9 @@ name: Validate plugins
 on:
   pull_request:
   push:
-    branches: [main]
+    # sync/next-skills: the PR for it is opened by the Actions token, which
+    # starts no pull_request run, so validate its pushes directly.
+    branches: [main, sync/next-skills]
 
 permissions:
   contents: read
