@@ -1,7 +1,7 @@
 {
   "name": "freckle",
   "description": "Freckle is data enrichment built for GTM teams who live in Claude. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep their CRMs data up to date.",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "author": {
     "name": "Freckle",
     "email": "support@freckle.io",
@@ -21,6 +21,5 @@
   ],
   "mcpServers": "./.mcp.json",
   "skills": "./skills/",
-  "privacyPolicyUrl": "https://freckle.io/privacy-policy",
-  "icon": "https://raw.githubusercontent.com/freckle-io/agent-plugins-mcp/main/claude/freckle-mcp/.claude-plugin/icon.png"
+  "privacyPolicyUrl": "https://freckle.io/privacy-policy"
 }
