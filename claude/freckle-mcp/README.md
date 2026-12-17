@@ -1,7 +1,8 @@
 # Freckle for Claude Code
 
 Build company and people lists, enrich leads, run Workflows, import CRM records,
-monitor Signals and sync Ads audiences through Freckle's hosted MCP server.
+get alerts on sales signals and sync Ads audiences through Freckle's hosted MCP
+server.
 
 ## Install
 
@@ -18,6 +19,19 @@ The plugin includes the `freckle` and `freckle-plan` skills. Enrichment and list
 runs can spend your Workspace's Freckle credits; the skills require a cost quote
 and your approval before spending them. Buying credits and deleting accounts
 are not exposed by the plugin.
+
+## What Signals are
+
+Signals are alerts about business events that help a B2B sales team decide when
+to reach out:
+
+- **Job openings and new hires** at companies.
+- **Job changes** for business contacts in a list the user chooses, so the team
+  knows when a contact has moved to a new company.
+
+Freckle does not individually notify contacts covered by a job-change alert.
+Anyone can opt out, including from alerts, by emailing
+[privacy@freckle.io](mailto:privacy@freckle.io).
 
 ## Data sources, legal basis and opt-out
 
