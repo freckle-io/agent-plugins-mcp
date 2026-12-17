@@ -29,10 +29,6 @@ to reach out:
 - **Job changes** for business contacts in a list the user chooses, so the team
   knows when a contact has moved to a new company.
 
-Freckle does not individually notify contacts covered by a job-change alert.
-Anyone can opt out, including from alerts, by emailing
-[privacy@freckle.io](mailto:privacy@freckle.io).
-
 ## Data sources, legal basis and opt-out
 
 Freckle returns business contact details for named people, such as work emails,
