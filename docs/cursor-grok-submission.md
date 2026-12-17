@@ -63,7 +63,7 @@ below.
 | Logo | the raw URL above |
 | Targets | Grok Bot, Cursor (Grok when available) |
 | Server | `https://next-api.freckle.io/mcp/full` (or this repo, to ship the skills) |
-| Description | Build and enrich B2B lead lists in Freckle: find companies and people, fill work emails and phone numbers, run Workflows, import HubSpot and Salesforce records, monitor Signals and sync Ads audiences. |
+| Description | Build and enrich B2B lead lists in Freckle: find companies and people, fill work emails and phone numbers, run Workflows, import HubSpot and Salesforce records, get alerts on sales signals and sync Ads audiences. |
 | Testing | A reviewer account with credits, or the sign-up path, plus the prompts below |
 
 Testing prompts (from the Codex review cases):
@@ -87,7 +87,7 @@ and `python3 scripts/validate-catalog.py` and open the PR from the Freckle org.
 ```json
 {
   "name": "freckle",
-  "description": "Freckle lead enrichment through Freckle's hosted MCP server. Build company and people lists, fill work emails, phone numbers and company details, run Workflows, import HubSpot and Salesforce records, monitor Signals and sync LinkedIn, Meta and Google Ads audiences.",
+  "description": "Freckle lead enrichment through Freckle's hosted MCP server. Build company and people lists, fill work emails, phone numbers and company details, run Workflows, import HubSpot and Salesforce records, get alerts on sales signals and sync LinkedIn, Meta and Google Ads audiences.",
   "category": "productivity",
   "source": {
     "source": "url",

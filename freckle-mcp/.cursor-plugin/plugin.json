@@ -1,7 +1,7 @@
 {
   "name": "freckle",
-  "version": "1.0.8",
-  "description": "Freckle is data enrichment built for GTM teams who live in Cursor. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep their CRMs data up to date.",
+  "version": "1.0.9",
+  "description": "Freckle is data enrichment built for GTM teams who live in Cursor. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, get alerts on sales signals such as job openings, new hires and job changes, build TAM maps, score leads, and keep their CRMs data up to date.",
   "author": {
     "name": "Freckle",
     "email": "support@freckle.io"
