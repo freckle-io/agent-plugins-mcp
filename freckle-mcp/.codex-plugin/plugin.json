@@ -118,7 +118,7 @@
         "commerce_description": "Freckle doesn't sell products or process payments in ChatGPT or Codex. Some actions use the Workspace's existing Freckle credits; the plugin states the cost and asks before spending them. Credits and plans are managed outside the plugin, in the Freckle app."
       },
       "publication": {
-        "release_notes": "Version 1.0.14 preserves Freckle's existing OAuth and OpenID Connect settings, including supported scopes, token revocation, token endpoint authentication methods and issuer validation.",
+        "release_notes": "Version 1.0.15 updates the workflow building instructions to use workflowNodes_getWorkflowNodes for both single and multiple node lookups.",
         "countries": []
       }
     }
