@@ -104,7 +104,6 @@ files that must remain outside the submission.
 | `claude/freckle-mcp/skills/freckle/SIGNALS.md` | SUBMIT | allowed type/path; UTF-8 without NUL where text |
 | `claude/freckle-mcp/skills/freckle/SKILL.md` | SUBMIT | allowed type/path; UTF-8 without NUL where text |
 | `docs/claude-directory-audit.md` | EXCLUDE | allowed type/path; UTF-8 without NUL where text |
-| `docs/openai-submission.md` | EXCLUDE | allowed type/path; UTF-8 without NUL where text |
 | `freckle-mcp/.codex-plugin/mcp.json` | EXCLUDE | other client's plugin packaging |
 | `freckle-mcp/.codex-plugin/plugin.json` | EXCLUDE | other client's plugin packaging |
 | `freckle-mcp/assets/freckle-dark.png` | EXCLUDE | allowed type/path; UTF-8 without NUL where text |
