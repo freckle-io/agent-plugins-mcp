@@ -150,6 +150,15 @@ When changing skills, update both `freckle-mcp/skills/` and
 `python3 scripts/audit_claude_directory.py` to check the submission file rules
 and detect skill drift; CI runs the same check.
 
+For OpenAI uploads, keep the OAuth settings in
+[`.codex-plugin/mcp.json`](freckle-mcp/.codex-plugin/mcp.json) aligned with
+[Freckle's MCP metadata](https://next-api.freckle.io/.well-known/oauth-protected-resource/mcp/full)
+and [Clerk's OpenID configuration](https://clerk.freckle.io/.well-known/openid-configuration).
+The portal requires `defaultScopes` when `scopesSupported` is set. Both lists
+use the five MCP scopes. Keep Clerk's additional metadata scopes in
+`oidcScopesSupported` only. Check the staged MCP settings for unexpected
+removals before publishing.
+
 The plugin ships no binaries, hooks or secrets. Sign-in goes through your
 client's OAuth flow, and integration secrets go only through the browser form
 the `connections_setup` tool returns.
