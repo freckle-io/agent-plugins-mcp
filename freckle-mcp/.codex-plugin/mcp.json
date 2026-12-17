@@ -11,7 +11,43 @@
               "mode": "cimd"
             },
             "authorizationUrl": "https://clerk.freckle.io/oauth/authorize",
-            "tokenUrl": "https://clerk.freckle.io/oauth/token"
+            "tokenUrl": "https://clerk.freckle.io/oauth/token",
+            "authorizationServerBase": "https://clerk.freckle.io",
+            "resource": "https://next-api.freckle.io/mcp/full",
+            "baseScopes": [],
+            "oidcEnabled": true,
+            "oidcConfigurationUrl": "https://clerk.freckle.io/.well-known/openid-configuration",
+            "oidcUserinfoEndpoint": "https://clerk.freckle.io/oauth/userinfo",
+            "oidcScopesSupported": [
+              "email",
+              "offline_access",
+              "openid",
+              "private_metadata",
+              "profile",
+              "public_metadata",
+              "user:org:read"
+            ],
+            "scopesSupported": [
+              "email",
+              "offline_access",
+              "openid",
+              "profile",
+              "user:org:read"
+            ],
+            "revocationUrl": "https://clerk.freckle.io/oauth/token/revoke",
+            "tokenEndpointAuthMethodsSupported": [
+              "client_secret_basic",
+              "client_secret_post",
+              "none"
+            ],
+            "authorizationResponseIssParameterSupported": true,
+            "defaultScopes": [
+              "email",
+              "offline_access",
+              "openid",
+              "profile",
+              "user:org:read"
+            ]
           }
         }
       }
