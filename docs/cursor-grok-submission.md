@@ -32,7 +32,7 @@ xAI form wants a background plate. Public URL for the form:
 ## OAuth: test first
 
 Freckle's Clerk OAuth server offers CIMD and no dynamic client registration
-(see [the OpenAI notes](./openai-submission.md#mcp-configuration)). Before
+(its `/.well-known/oauth-authorization-server` has no `registration_endpoint`). Before
 submitting, confirm that sign-in completes in **Cursor** and in **Grok Bot**.
 If a client only supports DCR, sign-in will fail there and the server needs a
 DCR endpoint or a pre-registered client first.
