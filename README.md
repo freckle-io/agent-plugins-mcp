@@ -14,7 +14,7 @@
 </p>
 
 Freckle is an AI-powered lead enrichment platform: build lists of companies and
-people, enrich and score them, import CRM records, get alerts on sales signals
+people, enrich and score them, import CRM records, get notified on sales events
 and push Ads audiences, all from natural language. This repo packages Freckle's MCP server
 and its skills for Claude Code, Codex, Claude Desktop, claude.ai and any other
 MCP client.

@@ -1,7 +1,7 @@
 # Freckle for Claude Code
 
 Build company and people lists, enrich leads, run Workflows, import CRM records,
-get alerts on sales signals and sync Ads audiences through Freckle's hosted MCP
+get notified on sales events and sync Ads audiences through Freckle's hosted MCP
 server.
 
 ## Install
@@ -22,7 +22,7 @@ are not exposed by the plugin.
 
 ## What Signals are
 
-Signals are alerts about business events that help a B2B sales team decide when
+Signals are business events that help a B2B sales team decide when
 to reach out:
 
 - **Job openings and new hires** at companies.

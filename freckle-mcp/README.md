@@ -1,7 +1,7 @@
 # Freckle for Cursor, Grok and Codex
 
 Build company and people lists, enrich leads, run Workflows, import CRM records,
-get alerts on sales signals and sync Ads audiences through Freckle's hosted MCP
+get notified on sales events and sync Ads audiences through Freckle's hosted MCP
 server.
 
 This folder is one plugin with a manifest per client:
