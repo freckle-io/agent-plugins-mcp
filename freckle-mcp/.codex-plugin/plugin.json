@@ -1,7 +1,7 @@
 {
   "name": "freckle-mcp",
-  "version": "1.0.16",
-  "description": "Freckle is data enrichment built for GTM teams who live in Codex. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep their CRMs data up to date.",
+  "version": "1.0.17",
+  "description": "Freckle is data enrichment built for GTM teams who live in Codex. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, build TAM maps, score leads, and keep their CRMs data up to date.",
   "author": {
     "name": "Freckle",
     "email": "support@freckle.io",
@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "Freckle",
     "shortDescription": "GTM data enrichment",
-    "longDescription": "Freckle is data enrichment built for GTM teams who live in Codex. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, monitor signals, build TAM maps, score leads, and keep their CRMs data up to date.",
+    "longDescription": "Freckle is data enrichment built for GTM teams who live in Codex. It helps GTM Engineers and RevOps build workflows using 40+ data providers to enrich contacts and companies, research accounts, build TAM maps, score leads, and keep their CRMs data up to date.",
     "developerName": "Freckle",
     "category": "Business & Operations",
     "capabilities": [
@@ -35,7 +35,7 @@
       "Author, run and change Workflows, with a cost quote and approval before credits are spent",
       "Schedule Workflows to rerun rows",
       "Import HubSpot and Salesforce records",
-      "Monitor Signals for job openings, new hires and job changes",
+      "Get notified on sales events such as job openings, new hires and job changes",
       "Sync Datasets to LinkedIn, Meta and Google Ads audiences",
       "Report on Workbooks, Datasets and Workflow runs",
       "Check the Workspace, credit balance and credit usage",
@@ -118,7 +118,7 @@
         "commerce_description": "Freckle doesn't sell products or process payments in ChatGPT or Codex. Some actions use the Workspace's existing Freckle credits; the plugin states the cost and asks before spending them. Credits and plans are managed outside the plugin, in the Freckle app."
       },
       "publication": {
-        "release_notes": "Version 1.0.15 updates the workflow building instructions to use workflowNodes_getWorkflowNodes for both single and multiple node lookups.",
+        "release_notes": "Version 1.0.17 describes Signals as sales events such as job openings, new hires and job changes.",
         "countries": []
       }
     }
