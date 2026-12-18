@@ -1,11 +1,11 @@
 ---
 name: freckle
-description: 'Work in Freckle through its MCP tools: find companies or people, get work emails, phone numbers or company details, enrich or score leads or a CSV of accounts, import HubSpot or Salesforce records, push Datasets to LinkedIn, Meta or Google Ads audiences, manage Workbooks and Workflows with their Datasets and runs, monitor Signals for new hires, job openings or job changes, or check the signed-in account, credits and connections. Read this skill before any Freckle request.'
+description: 'Work in Freckle through its MCP tools: find companies or people, get work emails, phone numbers or company details, enrich or score leads or a CSV of accounts, import HubSpot or Salesforce records, push Datasets to LinkedIn, Meta or Google Ads audiences, manage Workbooks and Workflows with their Datasets and runs, set up Signals for new hires, job openings or job changes, or check the signed-in account, credits and connections. Read this skill before any Freckle request.'
 ---
 
 # Freckle through MCP
 
-Freckle runs GTM data work: find companies and people, fill emails, phones and company facts through provider waterfalls, score and route rows, import CRM records, push ad audiences and watch Signals. Tool schemas and descriptions are authoritative for how to call things; this skill adds the GTM judgment they do not.
+Freckle runs GTM data work: find companies and people, fill emails, phones and company facts through provider waterfalls, score and route rows, import CRM records, push ad audiences and set up Signals. Tool schemas and descriptions are authoritative for how to call things; this skill adds the GTM judgment they do not.
 
 ## Ground rules
 
